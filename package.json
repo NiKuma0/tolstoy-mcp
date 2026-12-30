@@ -23,7 +23,7 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "@huggingface/tokenizers": "^0.2.0",
+    "@huggingface/tokenizers": "^0.3.0",
     "@modelcontextprotocol/server": "^2.3.1",
     "env-paths": "^4.0.0",
     "onnxruntime-node": "^1.30.0",
